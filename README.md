@@ -42,7 +42,7 @@ Install it with `./install.sh CBRPNK`.
 
 ```bash
 git clone https://github.com/rd6260/sddm-themes.git
-cd rd-sddm-themes
+cd sddm-themes
 ./install.sh
 ```
 
