@@ -7,31 +7,25 @@ A collection of my minimal, opinionated SDDM login themes.
 
 ### ironclad
 
-> Hot-rod editorial login — heavy Exo 2 type over a studio-grey backdrop.
+Install it with `./install.sh ironclad`.
 
 ![ironclad theme screenshot](screenshots/ironclad.png)
 
 
 ### pinkslip
 
-> Street-sticker login — poster-weight type, hot-pink accents, and a licence-plate password field.
+Install it with `./install.sh pinkslip`.
 
 ![pinkslip theme screenshot](screenshots/pinkslip.png)
 
 ### nothing
 
-> Dot-matrix widget login — inspired by Nothing OS.
-
-A three-panel layout: dot-matrix clock · password login · system actions. Light grey background, dark widget cards, red accents.
+Install it with `./install.sh nothing`.
 
 ![nothing theme screenshot](screenshots/nothing.png)
 
 
 ### CBRPNK
-
-> Bento-card cyberpunk login — robot poster, orange console, flat colour panels.
-
-Black canvas with four rounded cards: the poster, an orange console holding the login (click the user box to switch user, the green card to cycle sessions), and a grey clock. Power actions are the three circles. Bundles Archivo Black, Space Mono and Chakra Petch (all OFL).
 
 Install it with `./install.sh CBRPNK`.
 
